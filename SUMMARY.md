@@ -26,6 +26,17 @@
 * [Security and Privacy](ios-app/security-privacy.md)
 * [Troubleshooting](ios-app/troubleshooting.md)
 
+## Design Studio
+
+* [Overview](design-studio/README.md)
+* [Start a design](design-studio/start-a-design.md)
+* [Use the preview](design-studio/use-the-preview.md)
+* [Step 1: Customize your image](design-studio/step-1-customize-your-image.md)
+* [Step 2: Choose your options](design-studio/step-2-choose-your-options.md)
+* [Step 3: Review your proof and order](design-studio/step-3-review-and-order.md)
+* [Change a design in your cart](design-studio/edit-a-design-in-your-cart.md)
+* [Troubleshooting](design-studio/troubleshooting.md)
+
 ## Android App
 
 * [Android App overview](android-app/README.md)
