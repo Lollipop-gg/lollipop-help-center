@@ -30,6 +30,7 @@ There are no setup or art fees, and the price per piece drops as your order grow
 - [Step 2: Choose your options](step-2-choose-your-options.md)
 - [Step 3: Review your proof and order](step-3-review-and-order.md)
 - [Change a design in your cart](edit-a-design-in-your-cart.md)
+- [Set up your tags](set-up-your-tags.md)
 - [Troubleshooting](troubleshooting.md)
 
 ## Before you start

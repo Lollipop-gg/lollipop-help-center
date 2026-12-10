@@ -35,6 +35,7 @@
   * [Step 2: Choose your options](design-studio/step-2-choose-your-options.md)
   * [Step 3: Review your proof and order](design-studio/step-3-review-and-order.md)
   * [Change a design in your cart](design-studio/edit-a-design-in-your-cart.md)
+  * [Set up your tags](design-studio/set-up-your-tags.md)
   * [Troubleshooting](design-studio/troubleshooting.md)
 
 ## Android App

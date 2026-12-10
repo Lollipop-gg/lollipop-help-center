@@ -38,3 +38,5 @@ When you approve, your proof files are saved with your order. Anyone with the li
 After you approve, you're taken to your cart. Each design is its own line, showing your options and where the NFC tag goes. Check out as usual; shipping is worked out at checkout.
 
 To change a design that's already in your cart, see [Change a design in your cart](edit-a-design-in-your-cart.md).
+
+When your order arrives, [set up your tags](set-up-your-tags.md) in the Lollipop app so a tap opens your drop.
